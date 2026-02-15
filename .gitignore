@@ -1,0 +1,17 @@
+# Ignore all node_modules everywhere
+node_modules/
+
+# Environment files
+.env
+
+# Build folders
+dist/
+build/
+
+# Logs
+
+
+.env
+backend/.env
+frontend/.env
+node_modules/
